@@ -1,0 +1,17 @@
+{
+  "name": "RythuSetu AP — Mandi & Cold-Storage Matcher",
+  "short_name": "RythuSetu AP",
+  "description": "Bilingual decision-support PWA for Andhra Pradesh farmers to compare mandi prices and book nearby cold-storage slots.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#15803d",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='36' fill='%2315803d'/%3E%3Ctext x='96' y='122' font-size='96' text-anchor='middle' fill='white'%3E%F0%9F%8C%BE%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}

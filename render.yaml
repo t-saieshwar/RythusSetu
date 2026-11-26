@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: rythusetu-ap-mandi-matcher
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: DATA_DIR
+        value: /tmp/rythusetu-data
